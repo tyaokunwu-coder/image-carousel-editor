@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Afterimage · Interaction Lab</title>
+<meta name="description" content="Drag a collection of words and images into orbit. Shape the curve, pull focus and share your own version.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Afterimage · Interaction Lab">
+<meta property="og:description" content="Stagger or tilt? Drag the same nine images through two different diagonals.">
+<meta property="og:image" content="https://afterimage-carousel.tyaokunwu.chatgpt.site/cover.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23df3b20'/%3E%3Cellipse cx='20' cy='20' rx='6' ry='15' fill='none' stroke='white' transform='rotate(35 20 20)'/%3E%3C/svg%3E">
+<style>/* CSS */</style></head>
+<body>
+<div id="page">
+<header>
+ <a class="lab-home" id="home" href="#lab" aria-label="Interaction Lab, open collection"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 1h5v5H1zM10 1h5v5h-5zM1 10h5v5H1zM10 10h5v5h-5z"/></svg>Interaction Lab</a>
+ <nav><button id="demo"><svg viewBox="0 0 20 20"><path d="M4 2.5 17 10 4 17.5Z" fill="currentColor" stroke="none"/></svg><span>Play demo</span></button>
+ <button id="presets">Presets <svg viewBox="0 0 20 20"><path d="m5 8 5 5 5-5"/></svg></button>
+ <button id="share">Share<svg viewBox="0 0 20 20"><path d="M7.5 12.5 12.5 7.5M9 6l2.3-2.3a3.55 3.55 0 0 1 5 5L14 11M6 9l-2.3 2.3a3.55 3.55 0 0 0 5 5L11 14"/></svg></button></nav>
+</header>
+<main id="stage" aria-roledescription="carousel" aria-label="Coastal studies">
+ <canvas id="art" tabindex="0" aria-label="Drag or use arrow keys to turn the carousel. Press Enter to inspect a frame."></canvas>
+ <div class="lower"><div class="turn"><button id="prev" aria-label="Previous frame"><svg viewBox="0 0 20 20"><path d="m12 4-6 6 6 6"/></svg></button>
+ <button id="count" aria-label="Open current frame">01 / 09</button><button id="next" aria-label="Next frame"><svg viewBox="0 0 20 20"><path d="m8 4 6 6-6 6"/></svg></button></div>
+ <span id="cue">Drag to browse</span><button id="preview"><svg viewBox="0 0 20 20"><path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4"/></svg><span>Preview</span></button></div>
+ <span class="sr" id="status" aria-live="polite"></span>
+</main>
+<section id="editor" aria-label="Carousel editor">
+ <div class="tools">
+ <nav id="tabs"></nav>
+ <div class="extras">
+ <button id="move" title="Drag frames or titles into place" aria-pressed="false"><svg viewBox="0 0 20 20"><path d="M10 1v18M1 10h18M7 4l3-3 3 3M4 7l-3 3 3 3m12-6 3 3-3 3m-9 3 3 3 3-3"/></svg><span>Arrange</span></button>
+ <button id="undo" title="Undo" aria-label="Undo"><svg viewBox="0 0 20 20"><path d="M3 7h9a5 5 0 0 1 0 10H9M7 3 3 7l4 4"/></svg></button>
+ <button id="redo" title="Redo" aria-label="Redo"><svg viewBox="0 0 20 20"><path d="M17 7H8a5 5 0 0 0 0 10h3M13 3l4 4-4 4"/></svg></button>
+ <button id="reset"><svg viewBox="0 0 20 20"><path d="M3 3v5h5M3 8a7 7 0 1 1 .8 6"/></svg><span>Reset</span></button>
+ </div>
+ </div>
+ <div id="controls"></div><div id="options"></div>
+</section>
+</div>
+<section id="collection" aria-label="Interaction Lab" hidden></section>
+<dialog id="drawer" aria-labelledby="dialogTitle"></dialog>
+<dialog id="detail" aria-label="Frame detail"></dialog>
+<div id="pointer" hidden><svg viewBox="0 0 30 36"><path fill="#161615" stroke="white" stroke-width="1.85" d="M2 2L4 29l6-6 5.4 11 6-3-5.4-11 10-1z"/></svg></div>
+<output id="notice" role="status" hidden></output>
+<script type="application/json" id="start">{}</script>
+<script type="text/plain" id="license">/* LICENSE */</script>
+<script>/* JS */</script>
+</body></html>
